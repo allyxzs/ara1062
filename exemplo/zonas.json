@@ -1,0 +1,39 @@
+{
+  "threshold_per_10k": 0.25,
+  "zones": [
+    {
+      "name": "Centro",
+      "lines": [
+        "Azul"
+      ],
+      "stations": 10,
+      "population": 150000,
+      "area_km2": 10,
+      "x": 50,
+      "y": 45
+    },
+    {
+      "name": "Zona Norte",
+      "lines": [
+        "Azul",
+        "Verde"
+      ],
+      "stations": 8,
+      "population": 400000,
+      "area_km2": 35,
+      "x": 50,
+      "y": 15
+    },
+    {
+      "name": "Zona Leste",
+      "lines": [
+        "Vermelha"
+      ],
+      "stations": 5,
+      "population": 600000,
+      "area_km2": 50,
+      "x": 82,
+      "y": 50
+    }
+  ]
+}
