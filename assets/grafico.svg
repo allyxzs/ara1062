@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 536" font-family="system-ui,sans-serif">
+<rect width="880" height="536" fill="#070b12"/>
+<text x="40" y="48" fill="#eef4f8" font-size="26" font-weight="700">Stations per 10k residents by zone</text>
+<text x="40" y="76" fill="#9db0bd" font-size="15">ARA 1062 Urban Mobility Atlas · demo data · red = coverage gap</text>
+<text x="40" y="112" fill="#eef4f8" font-size="16">Centro</text>
+<rect x="40" y="122" width="520" height="14" rx="7" fill="#ffffff" opacity="0.09"/>
+<rect x="40" y="122" width="520" height="14" rx="7" fill="#38e1ff"/>
+<text x="580" y="134" fill="#38e1ff" font-size="16" font-weight="700">0.78 /10k · 14 stations</text>
+<text x="40" y="176" fill="#eef4f8" font-size="16">Zona Oeste</text>
+<rect x="40" y="186" width="520" height="14" rx="7" fill="#ffffff" opacity="0.09"/>
+<rect x="40" y="186" width="180" height="14" rx="7" fill="#38e1ff"/>
+<text x="580" y="198" fill="#38e1ff" font-size="16" font-weight="700">0.27 /10k · 8 stations</text>
+<text x="40" y="240" fill="#eef4f8" font-size="16">Zona Norte</text>
+<rect x="40" y="250" width="520" height="14" rx="7" fill="#ffffff" opacity="0.09"/>
+<rect x="40" y="250" width="140" height="14" rx="7" fill="#38e1ff"/>
+<text x="580" y="262" fill="#38e1ff" font-size="16" font-weight="700">0.21 /10k · 9 stations</text>
+<text x="40" y="304" fill="#eef4f8" font-size="16">Zona Sul</text>
+<rect x="40" y="314" width="520" height="14" rx="7" fill="#ffffff" opacity="0.09"/>
+<rect x="40" y="314" width="120" height="14" rx="7" fill="#ff5c5c"/>
+<text x="580" y="326" fill="#ff5c5c" font-size="16" font-weight="700">0.18 /10k · 7 stations</text>
+<text x="40" y="368" fill="#eef4f8" font-size="16">Zona Leste</text>
+<rect x="40" y="378" width="520" height="14" rx="7" fill="#ffffff" opacity="0.09"/>
+<rect x="40" y="378" width="60" height="14" rx="7" fill="#ff5c5c"/>
+<text x="580" y="390" fill="#ff5c5c" font-size="16" font-weight="700">0.09 /10k · 6 stations</text>
+<text x="40" y="432" fill="#eef4f8" font-size="16">Periferia Sul</text>
+<rect x="40" y="442" width="520" height="14" rx="7" fill="#ffffff" opacity="0.09"/>
+<rect x="40" y="442" width="13" height="14" rx="7" fill="#ff5c5c"/>
+<text x="580" y="454" fill="#ff5c5c" font-size="16" font-weight="700">0.02 /10k · 1 stations</text>
+</svg>
